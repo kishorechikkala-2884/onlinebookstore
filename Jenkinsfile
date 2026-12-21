@@ -8,7 +8,7 @@ pipeline{
         }
         stage ('validate') {
             steps {
-                echo "validating kishor in process"
+                echo "validating in process"
                 sh "mvn validate"
             }
         }
